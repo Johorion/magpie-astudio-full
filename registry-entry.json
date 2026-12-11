@@ -1,0 +1,11 @@
+{
+  "package": "magpie-astudio-full",
+  "name": "AStudio",
+  "providers": [
+    "astudio"
+  ],
+  "summary": {
+    "en": "AStudio (iFLYTEK Astron Studio) provider: web/desktop sign-in, live model catalog over the Responses gateway. Strict risk control: requests must mirror the official desktop client (clientVersion / studioVersion / clientType / official UA), or expect 401/403/429.",
+    "zh": "AStudio（讯飞星辰）供应商：网页/桌面端登录，走 Responses 网关的实时模型目录。风控严：请求必须与官方桌面端对齐（clientVersion / studioVersion / clientType / 官方 UA），否则易被 401/403/429。"
+  }
+}
